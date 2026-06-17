@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS Paper Submission Check"
+  short_description: "Pre-submission CS paper audit and scoring"
+  default_prompt: "Use $cs-paper-submission-check to audit my computer science manuscript before submission."
